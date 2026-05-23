@@ -3,17 +3,17 @@ import NewsCard from "./NewsCard";
 
 const newsList = [
   {
-    title: "New Creative Project",
+    title: "いきるあき",
     date: "2026.05.18",
     image: "/news1.jpg",
   },
   {
-    title: "Entertainment Research",
+    title: "だいもん",
     date: "2026.05.18",
     image: "/news2.jpg",
   },
   {
-    title: "Digital Innovation",
+    title: "広報",
     date: "2026.05.18",
     image: "/news3.jpg",
   },

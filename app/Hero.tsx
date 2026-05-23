@@ -18,13 +18,13 @@ export default function Hero() {
             ISARIBI with
           </p>
           <h1 className="text-6xl md:text-8xl font-bold leading-tight mt-6 text-center">
-            Building
+            にゃんこ
           <br />
-            New Worlds
+            Hakodate
           </h1>
 
           <p className="mt-8 text-lg text-gray-200">
-            世界中に感動体験を届ける
+            函館の原動力になるために
           </p>
         </div>
       </section>
